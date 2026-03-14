@@ -1,0 +1,30 @@
+{
+  "name": "fish-desktop",
+  "productName": "StrangeBug",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^26.2.0",
+    "electron-builder": "^23.6.0"
+  },
+  "build": {
+    "appId": "com.yourname.fishdesktop",
+    "productName": "StrangeBug",
+    "win": {
+      "target": "nsis",
+      "icon": "strangebug.ico"
+    },
+  "nsis": {
+    "oneClick": false,                         
+    "perMachine": false,                       
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,             
+    "createStartMenuShortcut": true,           
+    "shortcutName": "StrangeBug"                
+    }
+  }
+}
